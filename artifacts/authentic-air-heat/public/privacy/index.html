@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy | Authentic Air &amp; Heat, Inc.</title>
+    <meta name="description" content="Privacy Policy for Authentic Air & Heat, Inc., explaining how customer data, Housecall Pro records, and Cloudflare Workers AI chat messages are handled." />
+    <link rel="canonical" href="https://authenticairandheat.com/privacy/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --navy: #0f2942;
+        --navy-dark: #091b2c;
+        --accent: #c84b26;
+        --accent-soft: #fdf2ee;
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --text: #1e293b;
+        --muted: #475569;
+        --border: #e2e8f0;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+        color: var(--text);
+        background: var(--bg);
+        line-height: 1.65;
+      }
+      header {
+        background: var(--navy);
+        color: #fff;
+        padding: 16px 24px;
+        border-bottom: 3px solid var(--accent);
+      }
+      .header-inner {
+        max-width: 960px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+        color: #fff;
+      }
+      .brand img {
+        height: 44px;
+        width: auto;
+      }
+      .brand-title {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-weight: 700;
+        font-size: 1.05rem;
+      }
+      .brand-sub {
+        font-size: 0.8rem;
+        color: #cbd5e1;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        align-items: center;
+      }
+      nav a {
+        color: #e2e8f0;
+        text-decoration: none;
+        font-size: 0.92rem;
+        font-weight: 500;
+      }
+      nav a:hover { color: #fff; text-decoration: underline; }
+      .phone-cta {
+        background: var(--accent);
+        color: #fff !important;
+        padding: 8px 14px;
+        border-radius: 6px;
+        font-weight: 600;
+      }
+      main {
+        max-width: 960px;
+        margin: 36px auto 56px;
+        padding: 0 20px;
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 36px 40px;
+        box-shadow: 0 2px 10px rgba(15, 41, 66, 0.05);
+      }
+      @media (max-width: 640px) {
+        .card { padding: 24px 20px; }
+      }
+      .badge {
+        display: inline-block;
+        background: #e0edf8;
+        color: var(--navy);
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 10px;
+      }
+      h1 {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        color: var(--navy);
+        font-size: 2rem;
+        line-height: 1.2;
+        margin: 0 0 8px;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin-bottom: 24px;
+        padding-bottom: 18px;
+        border-bottom: 1px solid var(--border);
+      }
+      h2 {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        color: var(--navy);
+        font-size: 1.25rem;
+        margin: 28px 0 10px;
+      }
+      p { margin: 0 0 14px; }
+      ul { margin: 0 0 16px; padding-left: 22px; }
+      li { margin-bottom: 8px; }
+      .callout {
+        background: var(--accent-soft);
+        border-left: 4px solid var(--accent);
+        padding: 16px 20px;
+        border-radius: 6px;
+        margin: 20px 0;
+      }
+      .callout strong { color: var(--navy-dark); }
+      .legal-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 32px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border);
+      }
+      .legal-nav a {
+        color: var(--navy);
+        font-weight: 600;
+        text-decoration: none;
+        padding: 8px 14px;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        font-size: 0.9rem;
+      }
+      .legal-nav a:hover { background: #f1f5f9; }
+      footer {
+        background: var(--navy-dark);
+        color: #cbd5e1;
+        padding: 28px 24px;
+        font-size: 0.88rem;
+      }
+      .footer-inner {
+        max-width: 960px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      footer a { color: #e2e8f0; text-decoration: none; }
+      footer a:hover { text-decoration: underline; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <a class="brand" href="/">
+          <img src="/0_Authentic_Air_Transparent_-_Copy_1796456400693.png" alt="Authentic Air &amp; Heat, Inc. Logo" />
+          <div>
+            <div class="brand-title">Authentic Air &amp; Heat, Inc.</div>
+            <div class="brand-sub">FL DBPR License #CAC057830 &bull; Serving Homeowners Since 1996</div>
+          </div>
+        </a>
+        <nav>
+          <a href="/">Home</a>
+          <a href="/policies">Service Policies</a>
+          <a href="/terms/">Terms</a>
+          <a href="/payment-agreement/">Payment Agreement</a>
+          <a href="/privacy/">Privacy</a>
+          <a class="phone-cta" href="tel:9415267783">(941) 526-7783</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <article class="card">
+        <span class="badge">Privacy Policy</span>
+        <h1>Privacy Policy</h1>
+        <div class="meta">
+          <strong>Authentic Air &amp; Heat, Inc.</strong> &bull; Florida DBPR License #CAC057830 (Expires 08/31/2028)<br />
+          Effective Date: December 5, 2026 &bull; Phone: (941) 526-7783 &bull; Email: Authentic1@comcast.net
+        </div>
+        
+<p><strong>Authentic Air &amp; Heat, Inc.</strong> ("Company," "we," "us," or "our") respects your privacy. This Privacy Policy explains how we collect, use, store, and protect information when you visit <strong>https://authenticairandheat.com</strong>, interact with our website AI assistant, or engage us for residential HVAC services.</p>
+
+<h2>1. Information We Collect</h2>
+<ul>
+  <li><strong>Contact &amp; Service Information:</strong> When you call (941) 526-7783, email Authentic1@comcast.net, or schedule a job through Housecall Pro (HCP), we collect information you voluntarily provide—such as your name, phone number, email address, service property address, HVAC equipment details, and billing information.</li>
+  <li><strong>Website AI Assistant Messages:</strong> Messages you type into our on-site chat assistant are processed through Cloudflare Workers AI strictly to generate real-time answers to your HVAC questions. Please do not submit sensitive personal data (such as credit card numbers, Social Security numbers, or passwords) in the chat window.</li>
+  <li><strong>Technical &amp; Security Data:</strong> Our hosting provider (Cloudflare) automatically processes basic technical data—such as IP address, browser type, and request timestamps—to deliver web pages, prevent spam/abuse, and enforce chat rate limits.</li>
+</ul>
+
+<h2>2. How We Use Your Information</h2>
+<ul>
+  <li>To provide residential HVAC estimates, diagnostics, repairs, installations, maintenance, and warranty support.</li>
+  <li>To issue estimates, job agreements, invoices, and appointment notifications through <strong>Housecall Pro (HCP)</strong>.</li>
+  <li>To process payments or financing applications via Housecall Pro, Wisetack, or Klarna when you choose those options.</li>
+  <li>To comply with Florida DBPR licensing, municipal permitting, tax, and legal obligations.</li>
+  <li>To protect our website and business from fraud, spam, and unauthorized access.</li>
+</ul>
+
+<h2>3. Third-Party Service Providers</h2>
+<p>We do <strong>not</strong> sell, rent, or trade your personal information to third-party lead brokers or marketers. We share information only with trusted operational providers necessary to run our business:</p>
+<ul>
+  <li><strong>Housecall Pro (HCP):</strong> Customer scheduling, estimates, electronic contract approvals, invoicing, and payment processing.</li>
+  <li><strong>Wisetack &amp; Klarna:</strong> Third-party financing and pay-over-time providers, used only if you apply for or select financing.</li>
+  <li><strong>Cloudflare:</strong> Website hosting, DNS security, DDoS protection, and Workers AI chat processing.</li>
+  <li><strong>Permitting Authorities &amp; Equipment Manufacturers:</strong> Only as required to pull local HVAC permits or register/claim manufacturer equipment warranties.</li>
+</ul>
+
+<h2>4. Data Retention &amp; Security</h2>
+<p>We retain service records, signed/approved Housecall Pro estimates, invoices, and warranty documentation for as long as necessary to fulfill warranty obligations, accounting/tax requirements, and legal compliance under Florida law. We use HTTPS encryption and reputable third-party platforms to safeguard customer records, though no internet transmission is 100% immune from risk.</p>
+
+<h2>5. Your Privacy Rights &amp; Choices</h2>
+<p>You may contact us at any time to request access to, correction of, or deletion of your non-essential contact information (subject to records we must retain for completed contracts, taxes, warranties, or legal compliance). You may also opt out of non-transactional SMS or email communications at any time.</p>
+
+<h2>6. Children's Privacy</h2>
+<p>Our website and residential HVAC services are intended for adult homeowners and property managers (18+). We do not knowingly collect personal information from children under 13.</p>
+
+<h2>7. Updates &amp; Contact</h2>
+<p>We may update this Privacy Policy periodically; the Effective Date above reflects the latest revision. For privacy questions or requests, contact <strong>Authentic Air &amp; Heat, Inc.</strong> at <a href="mailto:Authentic1@comcast.net">Authentic1@comcast.net</a> or <a href="tel:9415267783">(941) 526-7783</a>.</p>
+
+        <div class="legal-nav">
+          <a href="/terms/">Terms &amp; Conditions</a>
+          <a href="/payment-agreement/">Payment &amp; Financing Agreement</a>
+          <a href="/privacy/">Privacy Policy</a>
+          <a href="/policies">Service Policies</a>
+          <a href="/">Return to Home</a>
+        </div>
+      </article>
+    </main>
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <strong>Authentic Air &amp; Heat, Inc.</strong> &bull; Florida State Certified Air Conditioning Contractor<br />
+          <strong>Florida DBPR License #CAC057830</strong> (Expires 08/31/2028) &bull; Residential HVAC Only
+        </div>
+        <div>
+          Phone: <a href="tel:9415267783">(941) 526-7783</a> &bull;
+          Email: <a href="mailto:Authentic1@comcast.net">Authentic1@comcast.net</a><br />
+          <a href="/terms/">Terms &amp; Conditions</a> &bull;
+          <a href="/payment-agreement/">Payment Agreement</a> &bull;
+          <a href="/privacy/">Privacy Policy</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
